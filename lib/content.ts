@@ -1,7 +1,7 @@
 export const site = {
   name: "Introspectiva Studio",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://introspectiva.digital",
-  description: "Estudio de diseño y desarrollo digital en Lima, Perú. Sitios web, tiendas online y sistemas a medida: estrategia, diseño y tecnología con intención.",
+  description: "Webs, tiendas online y sistemas para pequeños negocios en Lima, Perú. Explica tu oferta, facilita las consultas y organiza pedidos, clientes y tareas.",
 };
 
 export const services = [

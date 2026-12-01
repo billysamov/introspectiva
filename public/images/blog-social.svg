@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><radialGradient id="glow"><stop stop-color="#073bff" stop-opacity=".65"/><stop offset="1" stop-color="#080b10" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="#080b10"/>
+  <ellipse cx="1090" cy="390" rx="420" ry="470" fill="url(#glow)"/>
+  <path d="M940 0v630M1060 0v630M0 530h1200" stroke="#253952"/>
+  <text x="65" y="80" fill="#a9bddd" font-family="Arial,sans-serif" font-size="25" letter-spacing="3">INTROSPECTIVA STUDIO / BLOG</text>
+  <rect x="65" y="112" width="115" height="6" fill="#4286ff"/>
+  <g font-family="Arial,sans-serif" font-size="75" font-weight="700" letter-spacing="-3">
+    <text x="60" y="237" fill="#f2f2ed">Ideas para decidir.</text>
+    <text x="60" y="327" fill="#f2f2ed">Herramientas para</text>
+    <text x="60" y="417" fill="#4286ff">trabajar mejor.</text>
+  </g>
+  <text x="65" y="492" fill="#b1bdce" font-family="Arial,sans-serif" font-size="27">Webs · Ventas online · Organización del negocio</text>
+  <text x="65" y="580" fill="#f2f2ed" font-family="Arial,sans-serif" font-size="26">introspectiva.digital/blog</text>
+</svg>

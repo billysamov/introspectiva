@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Brand } from "./brand";
 
-const links = [["/proyectos", "Proyectos"], ["/servicios", "Servicios"], ["/estudio", "El estudio"]];
+const links = [["/proyectos", "Proyectos"], ["/servicios", "Servicios"], ["/blog", "Blog"], ["/estudio", "El estudio"]];
 export function Header() {
   const path = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);

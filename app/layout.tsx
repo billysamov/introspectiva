@@ -12,9 +12,9 @@ import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Introspectiva Studio — Diseño que mira más allá", template: "%s | Introspectiva Studio" },
+  title: { default: "Diseño web y sistemas para tu negocio | Introspectiva Studio", template: "%s | Introspectiva Studio" },
   description: site.description,
-  openGraph: { type: "website", locale: "es_PE", siteName: site.name, title: "Introspectiva Studio — Diseño que mira más allá", description: site.description, images: [{ url: "/images/hero-sculpture.png", width: 1536, height: 1024, alt: "Introspectiva Studio — diseño, estrategia y tecnología" }] },
+  openGraph: { type: "website", locale: "es_PE", siteName: site.name, title: "Diseño web y sistemas para tu negocio | Introspectiva Studio", description: site.description, images: [{ url: "/images/hero-sculpture.png", width: 1536, height: 1024, alt: "Webs y sistemas para pequeños negocios · Introspectiva Studio" }] },
   twitter: { card: "summary_large_image" },
 };
 
