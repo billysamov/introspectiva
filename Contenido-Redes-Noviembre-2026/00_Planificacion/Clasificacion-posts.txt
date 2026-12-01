@@ -1,0 +1,170 @@
+CLASIFICACIÓN DE LAS 14 PUBLICACIONES DE INTROSPECTIVA
+Revisión: 1 de diciembre de 2026
+
+Esta clasificación distingue propósito editorial, estilo visual y formato.
+Una publicación puede conservar su estilo visual aunque se cambie su tema.
+Los IDs P01-P14 corresponden a los nombres de las carpetas existentes.
+
+1. MARCA / NOSOTROS — P01, P07
+Presentan la personalidad y la perspectiva de Introspectiva.
+
+P01 / Mirar dentro. Crear hacia adelante.
+Formato: imagen individual.
+Estilo: 3D conceptual oscuro; arquitectura de cristal azul, luz y gran titular.
+Función: presentar el enfoque del estudio.
+Evaluación: línea visual aprovechable para contenido propio de Introspectiva.
+
+P07 / Una identidad que toma movimiento.
+Formato: video con imagen de portada, acercamiento y transiciones.
+Estilo: 3D conceptual oscuro; flecha azul y portal luminoso.
+Función: comunicar dirección, avance e identidad.
+Evaluación: la ilustración es un concepto de marca. El texto sobre «nuestro
+símbolo» debe ajustarse porque la flecha generada no reproduce el logo real.
+
+2. EDUCACIÓN / CONSEJOS — P03, P08, P09, P13
+Ayudan al público a entender decisiones sobre su web y muestran criterio.
+
+P03 / Un catálogo puede empezar sin carrito.
+Formato: imagen individual.
+Estilo: 3D conceptual oscuro; producto, conversación y equipo conectados.
+Función: «¿Sabías que?» sobre catálogos y venta consultiva.
+Evaluación: tema útil que puede funcionar sin mencionar un cliente.
+
+P08 / Tres preguntas antes de diseñar.
+Formato: imagen individual.
+Estilo: 3D editorial claro; signos de pregunta azules, blancos y transparentes.
+Función: orientar a quien está preparando un proyecto digital.
+Evaluación: línea educativa fácil de continuar con otros problemas del negocio.
+
+P09 / Dar jerarquía a una misma información.
+Formato: carrusel de 6 imágenes.
+Estilo: interfaces conceptuales 3D; portada oscura e interiores claros.
+Función: explicar jerarquía, agrupación y acciones de una interfaz.
+Evaluación: demuestra criterio mediante ejemplos conceptuales. Para convertirlo
+en una comparación comprobable, las versiones deberían usar exactamente el
+mismo contenido; las ilustraciones actuales expresan la idea de forma general.
+
+P13 / El botón también es contenido.
+Formato: imagen individual.
+Estilo: macro 3D oscuro de un componente digital; botón azul luminoso.
+Función: explicar cómo el texto de un botón anticipa la acción.
+Evaluación: relación directa entre la imagen, el tema y el servicio del estudio.
+
+3. PROCESO / CÓMO TRABAJAMOS — P06, P10
+Explican la colaboración y lo que recibe el cliente.
+
+P06 / Lo que recibes en cada etapa.
+Formato: carrusel de 6 imágenes.
+Estilo: proceso isométrico 3D; escalones, módulos y materiales claros.
+Función: explicar Descubrir, Estructurar, Diseñar, Construir y Lanzar.
+Evaluación: línea aprovechable para mostrar método y entregables.
+
+P10 / De la pregunta a la entrega.
+Formato: video de 24 segundos con las imágenes del proceso y transiciones.
+Estilo: portada oscura con nodos; desarrollo con escalones 3D claros.
+Función: resumir las cinco etapas.
+Evaluación: reutiliza el tema de P06. Conviene alternarlos o dar al video otra
+perspectiva para evitar repetir el mismo mensaje en un periodo corto.
+
+4. CONFIANZA / DUDAS DE CONTRATACIÓN — P12
+Ayuda a una persona interesada a entender el alcance de una web.
+
+P12 / Antes de pedir una propuesta web.
+Formato: carrusel de 5 imágenes.
+Estilo: 3D editorial claro; preguntas, documentos y paneles digitales.
+Función: explicar estructura, edición, inversión y entrega.
+Evaluación: contenido orientado a conversaciones comerciales con contexto.
+
+5. PROYECTOS DE CLIENTES POR REPLANTEAR — P02, P05, P11
+La intención original era mostrar trabajo previo, pero las imágenes nuevas
+representan el sector del cliente y no documentan la web que se desarrolló.
+
+P02 / Servitotales: ordenar una oferta B2B.
+Formato: carrusel de 6 imágenes.
+Estilo: ilustración industrial 3D oscura; cascos, guantes y piezas metálicas.
+Desajuste: el protagonismo de los suministros puede hacer pensar que el post
+promociona productos industriales. El aporte web de Introspectiva queda lejano.
+Replanteamiento posible: convertir el concepto en educación sobre catálogos
+B2B, o preparar un caso centrado en la necesidad, la estructura y el trabajo
+real de diseño/desarrollo, con evidencia visual coherente.
+
+P05 / Florentin: enseñar desde la web.
+Formato: carrusel de 6 imágenes.
+Estilo: ilustración educativa editorial oscura; libros, francés y conversación.
+Desajuste: el lenguaje visual puede leerse como promoción de clases de francés.
+Los libros y las burbujas no muestran la organización real de la web.
+Replanteamiento posible: enseñar cómo se estructura una web educativa, o
+presentar el proyecto con el papel del estudio explicado desde la primera pieza.
+
+P11 / SIIS: información técnica en contexto.
+Formato: carrusel de 6 imágenes.
+Estilo: macro tecnológico oscuro; conectores y fibras ópticas luminosas.
+Desajuste: puede parecer publicidad de conectividad o equipamiento. Además,
+el texto de Instagram dice que se utiliza una captura del portafolio, pero las
+imágenes entregadas son ilustraciones nuevas. Ese texto necesita corregirse.
+Replanteamiento posible: educación sobre catálogos técnicos o caso web con una
+explicación concreta del problema y la contribución del estudio.
+
+6. RECOPILACIÓN DE PROYECTOS POR REENFOCAR — P04, P14
+Dependen de los tres casos anteriores y heredan parte de su desajuste.
+
+P04 / Dos proyectos. Dos recorridos.
+Formato: video de 15 segundos.
+Estilo: composiciones 3D oscuras de industria y educación.
+Desajuste: compara sectores mediante ilustraciones; no permite examinar los
+recorridos de las webs. El texto «tal como aparecen en nuestro portafolio»
+necesita ajustarse al material que realmente se ve.
+
+P14 / Lo que hay detrás de una pantalla.
+Formato: carrusel de 5 imágenes.
+Estilo: bodegones conceptuales 3D, oscuros y claros; industria, libros y tecnología.
+Desajuste: combina proyectos, proceso y cierre de mes, pero no mantiene una
+única demostración visual del trabajo del estudio.
+Replanteamiento posible: convertirlo en una pieza sobre lo que conecta el
+diseño de distintos negocios, o en un resumen de aprendizajes de Introspectiva.
+El texto retrospectivo requiere que las publicaciones anteriores hayan salido.
+
+FAMILIAS VISUALES PARA ELEGIR CON PRECISIÓN
+
+A / 3D CONCEPTUAL OSCURO
+Negro, azul eléctrico, cristal, luz y titulares grandes.
+Referencias principales: P01, P03, P07, P13. También la portada de P10.
+
+B / 3D EDITORIAL CLARO
+Marfil, azul y objetos que explican preguntas o decisiones.
+Referencias principales: P08, P12; interiores de P06 y P09.
+
+C / INTERFACES Y COMPONENTES CONCEPTUALES
+Tarjetas, jerarquía, botones y recorridos digitales.
+Referencias principales: P09 y P13. Puede emplear fondo oscuro o claro.
+
+D / PROCESO ISOMÉTRICO
+Escalones y módulos que convierten las etapas en una secuencia visible.
+Referencias principales: P06 y el desarrollo del video P10.
+
+E / ILUSTRACIÓN DEL SECTOR DEL CLIENTE
+Industrial: P02. Educativo: P05. Tecnológico: P11.
+Combinaciones de esos sectores: P04 y P14.
+El estilo puede aprovecharse para contenido sectorial, pero por sí solo no
+constituye una demostración del trabajo web realizado.
+
+LECTURA DE LA PROPUESTA ACTUAL
+
+Marca: 2 publicaciones.
+Educación: 4 publicaciones.
+Proceso: 2 publicaciones.
+Preguntas de contratación: 1 publicación.
+Proyectos individuales: 3 publicaciones.
+Recopilaciones vinculadas a proyectos: 2 publicaciones.
+Total: 14 publicaciones; 5 de ellas se apoyan en trabajos ya realizados.
+
+PROPUESTA DE CONTINUIDAD PARA DISCUTIR
+
+Conservar como base las líneas de marca, educación, proceso y preguntas de
+contratación. Revisar P02, P04, P05, P11 y P14 antes de utilizarlos como casos.
+Separar la elección del estilo visual de la elección del tema: puede gustarte
+el aspecto industrial o tecnológico y aun así preferir un mensaje educativo
+centrado en lo que Introspectiva puede resolver para un negocio.
+
+Esta revisión clasifica el material existente; no cambia los diseños ni los
+textos de publicación originales. El archivo se guarda en la carpeta local.
