@@ -1,80 +1,132 @@
-IMÁGENES ORIGINALES / INTROSPECTIVA STUDIO
-
-Herramienta: generación integrada image_gen. Imágenes nuevas, sin referencias ni capturas del sitio.
-
-Dirección del prompt común: pieza editorial vertical 4:5, tipografía sans serif grande y legible en español, márgenes amplios, negro carbón, azul cobalto y blanco marfil, ilustración 3D original relacionada con el tema; nombre INTROSPECTIVA STUDIO, titular y texto exactos de cada lámina, pie introspectiva.digital. Sin marcas de agua, interfaces de clientes inventadas ni cifras de resultados.
+INTROSPECTIVA / DIRECCIÓN DE LAS IMÁGENES
+Reenfoque: 1 de diciembre de 2026.
+Herramienta: image_gen integrada. Referencias: las portadas originales generadas para esta colección.
+Se conserva el estilo visual; se sustituyen los mensajes sobre trabajos previos por posibilidades de servicio para un negocio.
+Paleta: azul cobalto, negro carbón, blanco marfil. Tipografía sans serif grande, márgenes amplios, objetos 3D y luz editorial.
 
 P01 / Mirar dentro. Crear hacia adelante.
-1. Mirar dentro. Crear hacia adelante. / Estrategia, diseño y desarrollo para experiencias digitales con intención.
+01. Mirar dentro. Crear hacia adelante.
+Estrategia, diseño y desarrollo para experiencias digitales con intención.
 
-P02 / Servitotales: ordenar una oferta B2B
-1. Una oferta industrial, bien organizada. / Servitotales · Web corporativa y catálogo B2B.
-2. Empezar por lo que se busca. / EPP, ferretería, suministros y maquinaria: líneas de negocio que orientan la exploración.
-3. Dar contexto al producto. / Las imágenes del catálogo acompañan la información de cada familia de soluciones.
-4. Conectar con una consulta. / Los accesos contextuales a WhatsApp permiten continuar la conversación con el equipo comercial.
-5. Un alcance que puedes recorrer. / Web corporativa · Catálogo B2B · Diseño UX/UI · Cotización por WhatsApp.
-6. Explora Servitotales. / Conoce la experiencia publicada en servitotales.com. Proyecto del portafolio de Introspectiva Studio.
+P02 / Una web que ordena tu oferta.
+Dirección de referencia: Keep the industrial 3D still life: cobalt shelves, pristine helmet, gloves, steel and copper. It illustrates a business product offering; the headline must clearly describe our digital catalog service. No client names or prior-project claims.
+01. Una web que ordena tu oferta.
+Diseñamos catálogos digitales para presentar tus productos con claridad.
+02. Tus productos, con estructura.
+Organizamos categorías para que las personas sepan por dónde empezar.
+03. Lo importante en cada ficha.
+Ordenamos imágenes, características e información útil para elegir y consultar.
+04. Del interés a una consulta.
+Conectamos las fichas con el canal de atención que necesita tu negocio.
+05. Un catálogo que acompaña tu venta.
+Definimos contigo si necesitas consultas, carrito o una evolución por etapas.
+06. Hablemos de tu catálogo.
+Cuéntanos qué vendes y cómo atiendes. Diseñamos el recorrido a partir de ahí.
 
 P03 / Un catálogo puede empezar sin carrito.
-1. Un catálogo puede empezar sin carrito. / Producto → consulta → equipo comercial. El recorrido depende de cómo funciona tu venta.
+01. Un catálogo puede empezar sin carrito.
+Producto → consulta → equipo comercial. El recorrido depende de cómo funciona tu venta.
 
-P04 / Dos proyectos. Dos recorridos.
-1. Dos proyectos. Dos recorridos. / Una estructura que parte de lo que necesita cada público.
+P04 / Una web que acompaña tu negocio.
+Dirección de referencia: Keep the two complementary sculptural worlds of industry and learning, cobalt and teal dark 3D editorial style. Use them as business possibilities, without referencing clients or past projects. No brand names on objects.
+01. Una web que acompaña tu negocio.
+Organizamos tu oferta. Diseñamos la experiencia. Conectamos el siguiente paso.
 
-P05 / Florentin: enseñar desde la web.
-1. Un espacio para acercarse al francés. / Florentin · Diseño web para una propuesta educativa.
-2. Conocer a quien enseña. / La presentación del profesor da contexto a su propuesta y a su marca personal.
-3. Explorar las clases. / Una página propia permite conocer la oferta sin concentrar toda la información en la portada.
-4. Seguir aprendiendo. / Recursos y artículos forman parte del recorrido público del sitio.
-5. Una experiencia con estructura. / Presentación personal · Clases · Recursos · Artículos · Acceso para alumnos.
-6. Conoce el proyecto Florentin. / Explora la experiencia publicada en proyecto-florentin.vercel.app.
+P05 / Haz visible lo que sabes.
+Dirección de referencia: Preserve the original editorial 3D books, ivory paper, cobalt glass speech bubbles, stone plinths, camera and dark blue palette. Remove Eiffel towers, French-language labels and any specific French-learning references; make this about expertise, services and learning in general.
+01. Haz visible lo que sabes.
+Diseñamos webs para presentar tus servicios, cursos y experiencia.
+02. Que entiendan lo que ofreces.
+Organizamos tu propuesta, a quién ayudas y qué puede encontrar cada persona.
+03. Cada servicio, su espacio.
+Damos contexto a tu oferta con páginas y contenidos que puedas explicar con claridad.
+04. Comparte conocimiento útil.
+Podemos preparar una estructura para artículos, recursos y materiales de aprendizaje.
+05. Un siguiente paso comprensible.
+Conectamos el contenido con consultas, inscripción o el contacto que defina tu alcance.
+06. Tu experiencia merece una buena web.
+Cuéntanos qué enseñas o qué servicio ofreces. Empezamos por entenderlo.
 
 P06 / Lo que recibes en cada etapa.
-1. Lo que recibes en cada etapa. / Nuestro proceso de diseño web: cinco etapas y decisiones compartidas.
-2. 01 · Descubrir. / Entendemos objetivos, audiencia y prioridades. Entregable: brief y alcance del sitio.
-3. 02 · Estructurar. / Organizamos páginas, mensajes y recorridos. Entregable: mapa web y estructura de contenido.
-4. 03 · Diseñar. / Revisamos identidad, pantallas y navegación. Entregable: prototipo navegable de la web.
-5. 04 · Construir. / Desarrollamos las páginas y conexiones acordadas. Entregable: web funcional en entorno de revisión.
-6. 05 · Lanzar. / Coordinamos la publicación y la entrega. Entregable: sitio publicado y documentación acordada.
+01. Lo que recibes en cada etapa.
+Nuestro proceso de diseño web: cinco etapas y decisiones compartidas.
+02. 01 · Descubrir.
+Entendemos objetivos, audiencia y prioridades. Entregable: brief y alcance del sitio.
+03. 02 · Estructurar.
+Organizamos páginas, mensajes y recorridos. Entregable: mapa web y estructura de contenido.
+04. 03 · Diseñar.
+Revisamos identidad, pantallas y navegación. Entregable: prototipo navegable de la web.
+05. 04 · Construir.
+Desarrollamos las páginas y conexiones acordadas. Entregable: web funcional en entorno de revisión.
+06. 05 · Lanzar.
+Coordinamos la publicación y la entrega. Entregable: sitio publicado y documentación acordada.
 
 P07 / Una identidad que toma movimiento.
-1. Miramos dentro. / Una idea clara es el punto de partida.
+01. Miramos dentro.
+Una idea clara es el punto de partida.
 
 P08 / Tres preguntas antes de diseñar.
-1. Tres preguntas antes de diseñar. / 01 ¿Qué ofreces?  02 ¿A quién te diriges?  03 ¿Qué necesita hacer esa persona en tu web?
+01. Tres preguntas antes de diseñar.
+01 ¿Qué ofreces?  02 ¿A quién te diriges?  03 ¿Qué necesita hacer esa persona en tu web?
 
 P09 / Dar jerarquía a una misma información.
-1. Mismo contenido. Otro orden. / Ejemplo conceptual de jerarquía visual: una misma oferta, organizada de dos maneras.
-2. Cuando todo pesa lo mismo. / Título, párrafos, servicios y botones compiten por la atención en esta composición ficticia.
-3. Definir un primer mensaje. / La propuesta principal ocupa el nivel más visible. La explicación aparece después.
-4. Agrupar lo que está relacionado. / Los servicios se presentan juntos, con títulos y espacios consistentes.
-5. Explicar el siguiente paso. / Una acción concreta permite entender qué se puede hacer después de leer.
-6. Diseñar también es ordenar. / Revisa mensaje, agrupación y acción. Después contrasta la propuesta con contenido y personas reales.
+01. Mismo contenido. Otro orden.
+Ejemplo conceptual de jerarquía visual: una misma oferta, organizada de dos maneras.
+02. Cuando todo pesa lo mismo.
+Título, párrafos, servicios y botones compiten por la atención en esta composición ficticia.
+03. Definir un primer mensaje.
+La propuesta principal ocupa el nivel más visible. La explicación aparece después.
+04. Agrupar lo que está relacionado.
+Los servicios se presentan juntos, con títulos y espacios consistentes.
+05. Explicar el siguiente paso.
+Una acción concreta permite entender qué se puede hacer después de leer.
+06. Diseñar también es ordenar.
+Revisa mensaje, agrupación y acción. Después contrasta la propuesta con contenido y personas reales.
 
 P10 / De la pregunta a la entrega.
-1. Todo empieza con una pregunta. / Descubrir: objetivos y alcance. Estructurar: mapa web y contenido.
+01. Todo empieza con una pregunta.
+Descubrir: objetivos y alcance. Estructurar: mapa web y contenido.
 
-P11 / SIIS: información técnica en contexto.
-1. La información técnica, más cerca. / SIIS Ingeniería · Proyecto del portafolio de Introspectiva.
-2. Un contexto empresarial. / Equipos y soluciones de fibra óptica para empresas y profesionales.
-3. Organizar la oferta. / El catálogo corporativo reúne información para explorar los productos en su contexto.
-4. Continuar la conversación. / Los puntos de contacto acompañan la presentación de la oferta técnica.
-5. El alcance del proyecto. / Catálogo B2B · Diseño de interfaz · Presencia corporativa.
-6. Conoce la ficha de SIIS. / Explora este proyecto en el portafolio de Introspectiva Studio.
+P11 / Conectamos tus procesos digitales.
+Dirección de referencia: Preserve the striking dark macro visual, cobalt luminous fibers, finely machined connector and studio lighting. Fibers are a conceptual metaphor for connecting business information. Discreet translucent interface cards may complement the scene. No telecom-provider claims, no real product models, no client names.
+01. Conectamos tus procesos digitales.
+Creamos sistemas web a partir de las tareas y la información de tu negocio.
+02. Tu información, en un lugar.
+Diseñamos paneles y flujos para organizar la información que tu equipo necesita consultar.
+03. Cada persona, su acceso.
+Definimos roles y permisos de acuerdo con las responsabilidades de tu equipo.
+04. Herramientas que se entienden.
+Revisamos qué servicios pueden conectarse y qué condiciones requiere cada integración.
+05. Empieza por lo esencial.
+Priorizamos un primer alcance útil y planificamos las siguientes mejoras contigo.
+06. Demos forma a tu sistema.
+Cuéntanos qué tarea repites o qué información cuesta encontrar. Partimos de ese problema.
 
 P12 / Antes de pedir una propuesta web.
-1. Antes de pedir una propuesta web. / Cuatro dudas que conviene conversar desde el inicio.
-2. ¿Landing o varias páginas? / La estructura depende del objetivo. Una campaña y una oferta con varios servicios pueden necesitar recorridos distintos.
-3. ¿Podré actualizar contenido? / Si necesitas editar con frecuencia, definimos un gestor de contenido y sus funciones dentro del alcance.
-4. ¿Qué define la inversión? / Páginas, funciones, contenido e integraciones. La propuesta también distingue los costos recurrentes que correspondan.
-5. ¿Qué pasa después de publicar? / Acordamos accesos, documentación y responsabilidades. Si necesitas soporte, definimos sus condiciones.
+01. Antes de pedir una propuesta web.
+Cuatro dudas que conviene conversar desde el inicio.
+02. ¿Landing o varias páginas?
+La estructura depende del objetivo. Una campaña y una oferta con varios servicios pueden necesitar recorridos distintos.
+03. ¿Podré actualizar contenido?
+Si necesitas editar con frecuencia, definimos un gestor de contenido y sus funciones dentro del alcance.
+04. ¿Qué define la inversión?
+Páginas, funciones, contenido e integraciones. La propuesta también distingue los costos recurrentes que correspondan.
+05. ¿Qué pasa después de publicar?
+Acordamos accesos, documentación y responsabilidades. Si necesitas soporte, definimos sus condiciones.
 
 P13 / El botón también es contenido.
-1. El botón también es contenido. / «Ver proyecto» anticipa el siguiente paso. Texto, destino y comportamiento deben ser coherentes. Ejemplo conceptual.
+01. El botón también es contenido.
+«Ver proyecto» anticipa el siguiente paso. Texto, destino y comportamiento deben ser coherentes. Ejemplo conceptual.
 
-P14 / Lo que hay detrás de una pantalla.
-1. Lo que hay detrás de una pantalla. / Una selección de proyectos y decisiones de Introspectiva Studio.
-2. Cada proyecto tiene su contexto. / Industria, educación y tecnología: la estructura parte de las preguntas de cada público.
-3. Las decisiones se pueden explicar. / Jerarquía, contenido y acciones conectan lo que el negocio ofrece con lo que una persona necesita encontrar.
-4. El proceso también se comparte. / Brief, estructura, prototipo, versión funcional y entrega. Cada etapa tiene algo concreto que revisar.
-5. Conversemos sobre tu siguiente paso. / Explora el portafolio y cuéntanos qué necesitas resolver. introspectiva.digital
+P14 / Tu negocio, más claro en digital.
+Dirección de referencia: Preserve the premium three-plinth editorial 3D still life: industrial metal component, ivory open book, luminous blue fiber optics. These are generic business sectors, not client references. Preserve original dark cover and ivory interior palettes, stone textures, lighting and composition.
+01. Tu negocio, más claro en digital.
+Unimos contenido, diseño y desarrollo para dar forma a lo que necesitas comunicar y hacer.
+02. Empezamos por tu negocio.
+Entendemos qué ofreces, a quién te diriges y qué necesitas resolver.
+03. Damos orden a tu propuesta.
+Organizamos servicios, productos y mensajes para construir un recorrido comprensible.
+04. Construimos lo que necesitas.
+Definimos páginas, funciones e integraciones dentro de un alcance que puedas revisar.
+05. Hablemos de tu siguiente paso.
+Cuéntanos tu contexto y lo que quieres mejorar. Le damos forma contigo.

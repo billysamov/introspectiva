@@ -4,10 +4,10 @@ En Introspectiva Studio comenzamos por preguntas concretas: qué ofrece la empre
 
 Somos un estudio de diseño y desarrollo digital en Lima, con trabajo remoto. Nuestra oferta abarca sitios web, tiendas online, sistemas a medida e identidad y experiencia digital.
 
-Durante noviembre compartiremos proyectos y decisiones de trabajo: cómo se estructura una oferta, qué revisamos en un prototipo y qué información hace falta antes de construir.
+En esta serie compartimos soluciones y decisiones de trabajo: cómo se estructura una oferta, qué revisamos en un prototipo y qué información hace falta antes de construir.
 
 El objetivo de esta serie es mostrar el criterio detrás de las pantallas y hacer más comprensible la colaboración con el estudio.
 
-Puedes conocer nuestro portafolio en https://introspectiva.digital/.
+Puedes conocer nuestros servicios en https://introspectiva.digital/.
 
 #IntrospectivaStudio #DiseñoWeb #EstudioDigital
