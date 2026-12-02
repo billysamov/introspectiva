@@ -1,7 +1,7 @@
 export const servicePresentation: Record<string, {
   headline: string; focus: string;
   capabilities: { title: string; text: string }[];
-  image: string; imageAlt: string; referenceTitle: string; referenceText: string;
+  image?: string; imageAlt: string; referenceTitle: string; referenceText: string;
   referenceHref: string; referenceCta: string;
 }> = {
   "diseno-web": {
@@ -12,7 +12,7 @@ export const servicePresentation: Record<string, {
       { title: "Una experiencia propia", text: "Diseñamos desde tu identidad, con interfaces claras y movimiento que acompaña el contenido." },
       { title: "Una base para crecer", text: "Construimos una web adaptable, con SEO técnico e integraciones definidas alrededor de tu negocio." },
     ],
-    image: "/images/siis-project.jpeg", imageAlt: "Captura publicada de la web de SIIS Ingeniería",
+    image: "/images/siis-desktop-20261202.jpg", imageAlt: "Captura actual de escritorio de SIIS Ingeniería",
     referenceTitle: "Información técnica, presentada con claridad.",
     referenceText: "SIIS Ingeniería reúne su oferta de equipos y fibra óptica en una experiencia de catálogo orientada a empresas.",
     referenceHref: "/proyectos/siis-ingenieria", referenceCta: "Explorar SIIS Ingeniería",
@@ -25,7 +25,7 @@ export const servicePresentation: Record<string, {
       { title: "Menos pasos para comprar", text: "Diseñamos carrito y checkout para que precio, envío y siguiente paso estén siempre claros." },
       { title: "La operación, conectada", text: "Definimos inventario, pedidos y medios de pago según la plataforma y las necesidades de tu equipo." },
     ],
-    image: "/images/gali-project.jpeg", imageAlt: "Captura publicada del catálogo de D Gali Home",
+    image: "/images/gali-desktop-20261202.jpg", imageAlt: "Captura actual de escritorio de D Gali Home",
     referenceTitle: "Una tienda llena de pequeños descubrimientos.",
     referenceText: "D Gali Home presenta regalos y juguetes en un catálogo visual pensado para explorar productos y ocasiones.",
     referenceHref: "/proyectos/d-gali-home", referenceCta: "Explorar D Gali Home",
@@ -38,9 +38,9 @@ export const servicePresentation: Record<string, {
       { title: "La información a mano", text: "Diseñamos paneles y vistas para que cada persona encuentre lo que necesita según su rol." },
       { title: "Permisos desde el inicio", text: "Planificamos accesos y validaciones antes de desarrollar, y verificamos los recorridos principales." },
     ],
-    image: "/images/introexp-project.jpeg", imageAlt: "Pantalla de acceso del sistema INTROEXP publicada en la web anterior",
-    referenceTitle: "Una puerta de entrada a tu operación.",
-    referenceText: "La interfaz de acceso de INTROEXP forma parte de las referencias publicadas por el estudio. Un punto de partida para conversar sobre portales y sistemas internos.",
+    imageAlt: "Demostración ilustrativa de un flujo de solicitudes",
+    referenceTitle: "Un flujo conectado, de principio a fin.",
+    referenceText: "Una demostración ilustrativa de cómo una solicitud avanza entre etapas, responsables y estados. El proceso concreto se define según la operación de tu negocio.",
     referenceHref: "/contacto?servicio=sistema", referenceCta: "Hablemos de tu operación",
   },
   "identidad-digital": {

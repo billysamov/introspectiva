@@ -2,7 +2,9 @@
 
 Revisados y guardados el 23 de octubre de 2026. Las imágenes descargadas se conservaron sin modificar; su formato JPEG se comprobó mediante lectura de imagen. Los logos adjuntos se copiaron íntegramente.
 
-| Archivo en `public/images` | Tamaño | Origen y uso |
+Actualización del 2 de diciembre de 2026: las cuatro capturas históricas `.jpeg` de esta tabla se han retirado de `public/images`. Sus fuentes se conservan aquí como registro histórico. El inventario actual de capturas, logos y dimensiones está en [project-assets.md](project-assets.md).
+
+| Archivo original | Tamaño | Origen y uso |
 | --- | --- | --- |
 | `hero-sculpture.png` | 1536 × 1024 | Generado con el tool integrado `image_gen`; imagen editorial abstracta del nuevo sitio. PNG real. |
 | `brand-original.jpeg` | 1376 × 768 | Adjunto del usuario `Logo_en_formato_202603292007.jpeg`. Logo completo original. |

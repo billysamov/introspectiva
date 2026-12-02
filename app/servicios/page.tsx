@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowUpRight, ArrowRight, ArrowDown } from "lucide-react";
-import { services, commonFaq, processSteps, liveClientProjects } from "@/lib/content";
+import { services, commonFaq, processSteps, liveClientProjects, projects } from "@/lib/content";
+import { ProjectPreview } from "@/components/project-media";
 import { PageIntro, Eyebrow, ContactCta, Faq } from "@/components/ui";
 import { ServiceDemo } from "@/components/service-demo";
 import { servicePresentation } from "@/lib/service-presentation";
@@ -32,10 +32,7 @@ export default function Services() {
       <div className={styles.liveCasesGrid}>
         {liveClientProjects.map(project => (
           <article key={project.slug} className={styles.liveCaseCard} data-reveal>
-            <div className={styles.liveCaseMedia}>
-              <Image src={project.image} alt={project.title} fill sizes="(max-width: 700px) 95vw, 45vw" className={styles.liveCaseImg} />
-              <span className={styles.liveCaseTag}>{project.tags[0]}</span>
-            </div>
+            <Link href={`/proyectos/${project.slug}`} aria-label={`Ver proyecto ${project.name}`}><ProjectPreview project={projects.find(p => p.slug === project.slug)!}/></Link>
             <div className={styles.liveCaseContent}>
               <div className={styles.liveCaseMeta}>
                 <span>{project.name}</span>

@@ -56,11 +56,11 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
     </section>
     <ServiceProcess key={slug} slug={slug}/>
     <section className={`wrap ${styles.referenceSection}`}>
-      <div className={`${styles.referenceVisual} ${slug === "identidad-digital" ? styles.brandReference : ""}`}>
+      {slug === "sistemas-a-medida" ? <ServiceDemo slug={slug} compact/> : <div className={`${styles.referenceVisual} ${slug === "identidad-digital" ? styles.brandReference : ""}`}>
         <span>DEL ESTUDIO / {slug === "identidad-digital" ? "NUESTRA IDENTIDAD" : "REFERENCIA PUBLICADA"}</span>
-        <div className={styles.referenceImage}><Image src={presentation.image} fill sizes="(max-width: 700px) 85vw, 45vw" alt={presentation.imageAlt}/></div>
-        <small>{slug === "identidad-digital" ? "Introspectiva Studio" : slug === "sistemas-a-medida" ? "INTROEXP · Interfaz de acceso" : slug === "ecommerce" ? "D Gali Home · eCommerce" : "SIIS Ingeniería · Catálogo B2B"}</small>
-      </div>
+        <div className={styles.referenceImage}>{presentation.image && <Image src={presentation.image} fill unoptimized={slug !== "identidad-digital"} sizes="(max-width: 700px) 85vw, 45vw" alt={presentation.imageAlt}/>}</div>
+        <small>{slug === "identidad-digital" ? "Introspectiva Studio" : slug === "ecommerce" ? "D Gali Home · eCommerce" : "SIIS Ingeniería · Catálogo B2B"}</small>
+      </div>}
       <div data-reveal><Eyebrow number="04">IDEAS QUE TOMAN FORMA</Eyebrow><h2>{presentation.referenceTitle}</h2><p>{presentation.referenceText}</p><TextLink href={presentation.referenceHref}>{presentation.referenceCta}</TextLink></div>
     </section>
     <section className={`wrap ${styles.audience}`} data-reveal><Eyebrow>¿ES PARA TI?</Eyebrow><p>{service.audience}</p><span>Partimos de lo que necesitas. El alcance, la inversión y los tiempos se definen contigo antes de comenzar.</span></section>

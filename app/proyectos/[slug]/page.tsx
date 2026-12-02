@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -6,6 +5,9 @@ import { projects } from "@/lib/content";
 import { Eyebrow, ContactCta } from "@/components/ui";
 import { pageMetadata } from "@/lib/metadata";
 import { HeroSection } from "@/components/hero-section";
+import { ProjectIdentity } from "@/components/project-media";
+import { ProjectViews } from "@/components/project-views";
+import styles from "@/components/project-media.module.css";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
@@ -24,19 +26,18 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
   if (!p) notFound();
   const next = projects[(projects.indexOf(p) + 1) % projects.length];
   const externalUrl = "externalUrl" in p ? (p.externalUrl as string | undefined) : undefined;
-  const coverSrc = "coverImage" in p && typeof p.coverImage === "string" ? p.coverImage : p.image;
 
   return (
     <>
-      <HeroSection variant="case" image={p.image} tone={slug === "servitotales" ? "rose" : slug === "florentin" ? "teal" : slug === "d-gali-home" ? "amber" : "blue"}>
+      <HeroSection variant="case" tone={slug === "servitotales" ? "rose" : slug === "florentin" ? "teal" : slug === "d-gali-home" ? "amber" : "blue"}>
       <div className="wrap project-detail-intro page-enter">
         <Link className="back-link" href="/proyectos">
           <ArrowLeft size={16} /> Todos los proyectos
         </Link>
+        <div className={styles.detailGrid}><div>
         <Eyebrow>{p.category} · {p.sector}</Eyebrow>
         <h1>
           {p.name}
-          <span>↗</span>
         </h1>
         <p>{p.summary}</p>
         <div className="tags">{p.scope.map((s) => <span key={s}>{s}</span>)}</div>
@@ -47,15 +48,13 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
             </a>
           </div>
         )}
+        </div><ProjectIdentity project={p} large/></div>
       </div>
       </HeroSection>
 
-      <div className={`wrap case-cover project-${p.color}`}>
-        <div className="case-image">
-          <Image src={coverSrc} alt={`Diseño de la web de ${p.name}`} fill priority sizes="90vw" />
-        </div>
-        <span>{p.label}</span>
-      </div>
+      <section className={`wrap ${styles.gallery}`} aria-label={`Capturas de ${p.name}`}>
+        <ProjectViews name={p.name} desktop={{src:p.image,width:p.imageWidth,height:p.imageHeight}} mobile={{src:p.mobileImage,width:p.mobileWidth,height:p.mobileHeight}}/>
+      </section>
 
       <section className="wrap case-story section">
         <div>
