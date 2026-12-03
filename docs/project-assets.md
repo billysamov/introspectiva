@@ -1,38 +1,43 @@
-# Imágenes de proyectos
+# Videos y marcas de proyectos
 
-Las tarjetas muestran la captura completa con `object-fit: contain`. Los detalles usan sus dimensiones originales y altura automática. Las capturas verticales se presentan como vistas móviles; no se estiran dentro de un marco de escritorio. Cada figura permite abrir el archivo original en otra pestaña.
+Los cinco proyectos usan recorridos reales en video, con tomas independientes en escritorio (1280 × 800) y móvil (390 × 844). Cada recorrido muestra el inicio y un desplazamiento por aproximadamente tres pantallas, con regreso suave al principio para reproducirse en bucle. Duración: aproximadamente 19 a 22 segundos, sin audio.
 
-Los logos se guardan localmente en `public/images/project-logos/` para evitar depender de servidores externos al mostrar el portafolio. No se recolorean. Fuentes consultadas el 2 de diciembre de 2026:
+Los videos se sirven en WebM VP9 con MP4 H.264 como alternativa. Se guardan en `public/videos/projects/`, junto a un JPG del primer fotograma utilizado como poster durante la carga. Compresión MP4: CRF 23, 25 fps, yuv420p y faststart. WebM: VP9, CRF 34 y sin pista de audio. Las imágenes anteriores se conservan para metadatos de redes sociales; ya no son el contenido de las tarjetas ni del visor de proyectos.
 
-- Servitotales: https://www.servitotales.com/images/brand/logo.svg (marca completa enlazada por los datos estructurados de su web).
-- Florentin: https://proyecto-florentin.vercel.app/logo.png (logo utilizado en la cabecera).
-- D Gali Home: archivo `logo_dgali-2-1300x511.png` adjunto por el usuario, guardado como `d-gali-home-logo.png`.
-- SIIS Ingeniería: archivo `siis-logo-new.png` adjunto por el usuario, guardado como `siis-ingenieria-logo.png`.
+## Fuentes
 
-Introspectiva utiliza el símbolo vectorial existente del componente `BrandMark`, junto al nombre del estudio.
+Grabaciones realizadas el 3 de diciembre de 2026:
 
-Para sustituir una captura, actualizar también sus dimensiones en `lib/content.ts`. Mantener su proporción original. Se sirve el archivo original mediante `unoptimized` para evitar una segunda compresión del texto de las interfaces.
+| Proyecto | Prefijo de archivos | Fuente |
+| --- | --- | --- |
+| Servitotales | servitotales | https://www.servitotales.com/ |
+| Florentin | florentin | https://proyecto-florentin.vercel.app/ |
+| D Gali Home | d-gali-home | https://dgalihome.com.pe/ |
+| SIIS Ingeniería | siis-ingenieria | https://siis.com.pe/ |
+| Introspectiva Studio | introspectiva-studio | Portada actual de este repositorio, vista local |
 
-## Vistas de escritorio y móvil
+Cada prefijo tiene los sufijos `-desktop.mp4`, `-mobile.mp4`, sus versiones WebM y sus respectivos posters JPG. En Florentin se cierra la bienvenida mediante el botón Comenzar antes de grabar.
 
-Los cinco proyectos tienen capturas nuevas, tomadas el 2 de diciembre de 2026 mediante el navegador. Los nombres terminan en `-desktop-20261202.jpg` y `-mobile-20261202.jpg`. No incluyen la interfaz del navegador ni se han reconstruido con IA. El diseño móvil de SIIS muestra un logo distinto al de su cabecera de escritorio; las capturas reflejan la web tal como se publica.
+## Presentación y reproducción
 
-Las tarjetas muestran ambas vistas simultáneamente. El detalle usa `ProjectViews` con dos botones accesibles, Escritorio y Móvil, y conserva el enlace al archivo completo de la vista elegida. Las referencias de Servicios utilizan las mismas capturas actuales. Las capturas anteriores se han retirado de `public/images/`.
+- Las tarjetas de Proyectos y las referencias de Servicios muestran los dos videos conservando su proporción mediante object-fit: contain. Los logos permanecen separados y sin recolorear.
+- En las tarjetas los dos videos se activan al pasar el cursor por el proyecto o enfocarlo con el teclado, y se pausan al salir. En pantallas táctiles la tarjeta mantiene su poster y el toque abre el proyecto.
+- Dentro del proyecto la vista seleccionada se reproduce automáticamente al entrar en pantalla, sin necesidad de pasar el cursor. No se muestran controles nativos, línea de tiempo ni botón flotante de imagen en imagen. Se puede alternar entre Escritorio y Móvil y abrir el WebM original.
+- ProjectVideo asigna la fuente al acercarse a la pantalla, reproduce solo los videos visibles y pausa al cambiar de pestaña o activar la pausa general del sitio.
+- Se respetan el movimiento reducido y el ahorro de datos: no hay reproducción automática en esos casos. El enlace al archivo permite abrir el video en el reproductor del navegador.
+- Las barras de desplazamiento se ocultan mediante CSS solo en el navegador de grabación. La web continúa desplazándose normalmente y no se recorta su contenido para esconderlas. La barra de este sitio sigue funcionando.
 
-| Proyecto | Escritorio | Móvil | Fuente |
-| --- | --- | --- | --- |
-| Servitotales | 1905 × 1191 | 585 × 1073 | https://www.servitotales.com/ |
-| Florentin | 1910 × 1194 | 590 × 1082 | https://proyecto-florentin.vercel.app/ |
-| D Gali Home | 1905 × 1191 | 585 × 1073 | https://dgalihome.com.pe/ |
-| SIIS Ingeniería | 1905 × 1191 | 585 × 1073 | https://siis.com.pe/ |
-| Introspectiva Studio | 1905 × 1191 | 585 × 1073 | Portada actual de este repositorio, vista local |
+## Renovar grabaciones
 
-## Revisión de capturas anteriores
+Ejecutar `node scripts/record-projects.mjs` con Playwright y FFmpeg instalados. Se pueden indicar los slugs a renovar: `node scripts/record-projects.mjs florentin`. Estas herramientas no son dependencias de producción.
 
-- D Gali y SIIS: las imágenes antiguas de 720 × 1600 incluían la interfaz del teléfono y se reutilizaban en Servicios. Se sustituyeron por las capturas limpias actuales.
-- INTROEXP: la imagen de 475 × 736 se ampliaba dentro de una referencia visual y perdía definición. No hay una URL pública verificada del sistema que permita recapturarlo. Se retiró esa imagen y se utiliza una demostración de flujo hecha con componentes, etiquetada como ilustrativa.
-- Servitotales y Florentin: renovadas las cuatro capturas de 1440 × 900 y añadida una vista móvil real a cada proyecto.
-- Primeras capturas de D Gali y SIIS: sustituidas las de 1425 × 928 y 375 × 812 por las nuevas. Las móviles anteriores podían ampliarse a 440 px, por encima de su ancho original.
-- Q&S Telecom: retirada la captura antigua que no se utilizaba en el portafolio actual.
+Variables opcionales: PLAYWRIGHT_MODULE (ruta absoluta del módulo instalado), FFMPEG_PATH (ejecutable), CHROMIUM_PATH y LOCAL_URL. Las tomas originales, fotogramas de revisión y manifiesto se guardan en tmp/project-recordings/, fuera de Git. lib/content.ts define las fuentes, posters y dimensiones.
 
-La revisión se basa en la inspección visual, las dimensiones y el uso real de cada archivo. No se aplica un umbral automático de desenfoque: una imagen con fondos suaves puede ser correcta y el texto de una captura pequeña puede perder detalle solo por su escala.
+## Logos
+
+Se sirven desde public/images/project-logos/, sin recolorearlos:
+
+- Servitotales: marca completa de https://www.servitotales.com/images/brand/logo.svg.
+- Florentin: logo de cabecera de https://proyecto-florentin.vercel.app/logo.png.
+- D Gali Home y SIIS Ingeniería: PNG adjuntos por el usuario, conservando colores y transparencia.
+- Introspectiva: símbolo vectorial BrandMark y nombre del estudio.

@@ -95,6 +95,8 @@ export const liveClientProjects = [
 export const projects = [
   {
     slug: "servitotales",
+    desktopVideo: { src: "/videos/projects/servitotales-desktop.mp4", poster: "/videos/projects/servitotales-desktop.jpg", width: 1280, height: 800 },
+    mobileVideo: { src: "/videos/projects/servitotales-mobile.mp4", poster: "/videos/projects/servitotales-mobile.jpg", width: 390, height: 844 },
     name: "SERVITOTALES S.A.C.",
     category: "Web corporativa",
     sector: "Suministros industriales & minería",
@@ -116,6 +118,8 @@ export const projects = [
   },
   {
     slug: "florentin",
+    desktopVideo: { src: "/videos/projects/florentin-desktop.mp4", poster: "/videos/projects/florentin-desktop.jpg", width: 1280, height: 800 },
+    mobileVideo: { src: "/videos/projects/florentin-mobile.mp4", poster: "/videos/projects/florentin-mobile.jpg", width: 390, height: 844 },
     name: "Florentin — Le Français",
     category: "Diseño web",
     sector: "Educación & idiomas",
@@ -137,6 +141,8 @@ export const projects = [
   },
   {
     slug: "d-gali-home",
+    desktopVideo: { src: "/videos/projects/d-gali-home-desktop.mp4", poster: "/videos/projects/d-gali-home-desktop.jpg", width: 1280, height: 800 },
+    mobileVideo: { src: "/videos/projects/d-gali-home-mobile.mp4", poster: "/videos/projects/d-gali-home-mobile.jpg", width: 390, height: 844 },
     name: "D Gali Home",
     category: "eCommerce",
     sector: "Regalos & juguetes",
@@ -153,10 +159,12 @@ export const projects = [
     challenge: "Presentar una oferta estacional de regalos y juguetes de forma atractiva, facilitando que el visitante explore y encuentre una opción para cada ocasión.",
     approach: "El proyecto combina una presentación visual del catálogo con una estructura de comercio electrónico. La selección de productos ocupa el centro de la experiencia.",
     scope: ["Tienda online", "Presentación de catálogo", "Experiencia de compra"],
-    note: "Capturas de la web pública dgalihome.com.pe en escritorio y móvil.",
+    note: "Recorridos en video de la web pública dgalihome.com.pe en escritorio y móvil.",
   },
   {
     slug: "siis-ingenieria",
+    desktopVideo: { src: "/videos/projects/siis-ingenieria-desktop.mp4", poster: "/videos/projects/siis-ingenieria-desktop.jpg", width: 1280, height: 800 },
+    mobileVideo: { src: "/videos/projects/siis-ingenieria-mobile.mp4", poster: "/videos/projects/siis-ingenieria-mobile.jpg", width: 390, height: 844 },
     name: "SIIS Ingeniería",
     category: "Web corporativa",
     sector: "Tecnología & telecomunicaciones",
@@ -173,10 +181,12 @@ export const projects = [
     challenge: "Organizar una oferta técnica de equipos y fibra óptica para que empresas y profesionales puedan conocer los productos y encontrar información relevante.",
     approach: "Una experiencia de catálogo corporativo orientada al contexto B2B, con una presentación clara de la oferta y puntos de contacto para continuar la conversación comercial.",
     scope: ["Catálogo B2B", "Diseño de interfaz", "Presencia corporativa"],
-    note: "Capturas de la web pública siis.com.pe en escritorio y móvil.",
+    note: "Recorridos en video de la web pública siis.com.pe en escritorio y móvil.",
   },
   {
     slug: "introspectiva-studio",
+    desktopVideo: { src: "/videos/projects/introspectiva-studio-desktop.mp4", poster: "/videos/projects/introspectiva-studio-desktop.jpg", width: 1280, height: 800 },
+    mobileVideo: { src: "/videos/projects/introspectiva-studio-mobile.mp4", poster: "/videos/projects/introspectiva-studio-mobile.jpg", width: 390, height: 844 },
     name: "Introspectiva Studio",
     category: "Diseño web",
     sector: "Estudio digital",

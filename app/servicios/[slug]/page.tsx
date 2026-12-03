@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, ArrowDown } from "lucide-react";
-import { services } from "@/lib/content";
+import { services, projects } from "@/lib/content";
+import { ProjectPreview } from "@/components/project-media";
 import { servicePresentation } from "@/lib/service-presentation";
 import { Button, Eyebrow, Faq, ContactCta, TextLink } from "@/components/ui";
 import { ServiceDemo } from "@/components/service-demo";
@@ -56,7 +57,7 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
     </section>
     <ServiceProcess key={slug} slug={slug}/>
     <section className={`wrap ${styles.referenceSection}`}>
-      {slug === "sistemas-a-medida" ? <ServiceDemo slug={slug} compact/> : <div className={`${styles.referenceVisual} ${slug === "identidad-digital" ? styles.brandReference : ""}`}>
+      {slug === "sistemas-a-medida" ? <ServiceDemo slug={slug} compact/> : slug !== "identidad-digital" ? <Link href={presentation.referenceHref} aria-label={`Explorar proyecto ${slug === "ecommerce" ? "D Gali Home" : "SIIS Ingeniería"}`}><ProjectPreview project={projects.find(p => p.slug === (slug === "ecommerce" ? "d-gali-home" : "siis-ingenieria"))!}/></Link> : <div className={`${styles.referenceVisual} ${styles.brandReference}`}>
         <span>DEL ESTUDIO / {slug === "identidad-digital" ? "NUESTRA IDENTIDAD" : "REFERENCIA PUBLICADA"}</span>
         <div className={styles.referenceImage}>{presentation.image && <Image src={presentation.image} fill unoptimized={slug !== "identidad-digital"} sizes="(max-width: 700px) 85vw, 45vw" alt={presentation.imageAlt}/>}</div>
         <small>{slug === "identidad-digital" ? "Introspectiva Studio" : slug === "ecommerce" ? "D Gali Home · eCommerce" : "SIIS Ingeniería · Catálogo B2B"}</small>

@@ -52,8 +52,8 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
       </div>
       </HeroSection>
 
-      <section className={`wrap ${styles.gallery}`} aria-label={`Capturas de ${p.name}`}>
-        <ProjectViews name={p.name} desktop={{src:p.image,width:p.imageWidth,height:p.imageHeight}} mobile={{src:p.mobileImage,width:p.mobileWidth,height:p.mobileHeight}}/>
+      <section className={`wrap ${styles.gallery}`} aria-label={`Videos de ${p.name}`}>
+        <ProjectViews name={p.name} desktop={p.desktopVideo} mobile={p.mobileVideo}/>
       </section>
 
       <section className="wrap case-story section">
