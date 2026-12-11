@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import Image from "next/image";
 import gsap from "gsap";
-import { ArrowDownRight, ArrowRight, FileText, MessageSquare, Plus } from "lucide-react";
+import { ArrowDownRight, ArrowRight, Check, ChevronDown } from "lucide-react";
 import { getServiceWorkflow } from "@/lib/service-workflows";
+import { getProcessVisual } from "@/lib/service-process-visuals";
 import { useMotionSettings } from "@/components/motion";
 import styles from "./service-process.module.css";
 
@@ -32,6 +34,7 @@ export function ServiceProcess({ slug }: { slug: string }) {
   if (!workflow) return null;
   const step = workflow.steps[selected];
   const number = String(selected + 1).padStart(2, "0");
+  const visual = getProcessVisual(slug, selected);
 
   return (
     <section className={styles.section} aria-labelledby={`${id}-title`} id="proceso">
@@ -64,36 +67,35 @@ export function ServiceProcess({ slug }: { slug: string }) {
               </li>
             ))}
           </ol>
-          <p className={styles.navigationNote}>Avanzamos con tu feedback.<br/>Cada fase tiene un entregable concreto.</p>
+          <p className={styles.navigationNote}>Selecciona una etapa para ver qué hacemos.</p>
         </div>
 
         <div className={styles.panel} id={`${id}-panel`} role="region" aria-label="Detalle de la etapa seleccionada" aria-live="polite" aria-atomic="true">
           <div className={styles.panelTop}>
-            <span><i aria-hidden="true"/> PROCESO DE TRABAJO</span>
+            <span><i aria-hidden="true"/> {step.label.toUpperCase()}</span>
             <span>{number} <span className={styles.panelSlash}>/</span> 05</span>
           </div>
           <div ref={panelRef} className={styles.panelContent}>
+            <figure className={styles.stageVisual}>
+              <Image key={visual.src} src={visual.src} alt={visual.alt} width={960} height={580} unoptimized/>
+              <figcaption>Ejemplo ilustrativo · {visual.caption}</figcaption>
+            </figure>
             <div className={styles.stageHeading}>
-              <p className={styles.stageLabel}>ETAPA {number} · {step.label}</p>
               <h3>{step.title}</h3>
               <p>{step.description}</p>
             </div>
-            <div className={styles.stageDetails}>
-              <div className={styles.activity}>
-                <h4>Qué hacemos</h4>
-                <ul>{step.activities.map((activity) => <li key={activity}><Plus size={12} aria-hidden="true"/><span>{activity}</span></li>)}</ul>
-              </div>
-              <div className={styles.deliverable}>
-                <div className={styles.documentHeader}><FileText size={20} aria-hidden="true"/><span>EL ENTREGABLE</span><span className={styles.documentNumber}>{number}</span></div>
-                <h4>{step.deliverable}</h4>
-                <p>Lo que revisamos juntos</p>
-                <ul>{step.review.map((item) => <li key={item}><span aria-hidden="true"/>{item}</li>)}</ul>
-              </div>
+            <div className={styles.outcome}>
+              <Check size={18} aria-hidden="true"/>
+              <p><span>RECIBES</span>{step.deliverable}</p>
             </div>
-            <div className={styles.collaboration}>
-              <MessageSquare size={18} aria-hidden="true"/>
-              <div><h4>Tu participación</h4><p>{step.collaboration}</p></div>
-            </div>
+            <details key={`${slug}-${selected}`} className={styles.moreDetails}>
+              <summary>Qué incluye esta etapa <ChevronDown size={16} aria-hidden="true"/></summary>
+              <div className={styles.detailColumns}>
+                <div><h4>Qué hacemos</h4><ul>{step.activities.map((activity) => <li key={activity}>{activity}</li>)}</ul></div>
+                <div><h4>Qué revisamos contigo</h4><ul>{step.review.map((item) => <li key={item}>{item}</li>)}</ul></div>
+              </div>
+              <p className={styles.participation}><strong>Tu participación.</strong> {step.collaboration}</p>
+            </details>
           </div>
           <div className={styles.panelBottom} aria-hidden="true">
             <span>ESTRATEGIA + DISEÑO + TECNOLOGÍA</span>

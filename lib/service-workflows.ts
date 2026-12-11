@@ -17,7 +17,7 @@ export type ServiceWorkflow = {
 
 export const serviceWorkflows: Record<ServiceWorkflowSlug, ServiceWorkflow> = {
   "diseno-web": {
-    introduction: "De la primera conversación a una web lista para recibir visitas. En cada etapa sabes qué estamos construyendo, qué revisamos contigo y qué viene después.",
+    introduction: "Del primer mapa a la web publicada. Mira qué hacemos y qué recibes en cada paso.",
     steps: [
       {
         label: "Descubrir",
@@ -67,7 +67,7 @@ export const serviceWorkflows: Record<ServiceWorkflowSlug, ServiceWorkflow> = {
     ],
   },
   ecommerce: {
-    introduction: "Una tienda necesita una buena experiencia de compra y una operación ordenada. Diseñamos ambas, con revisiones concretas desde el catálogo hasta el primer pedido de prueba.",
+    introduction: "Del catálogo al primer pedido de prueba. Así conectamos la compra con la gestión de tu tienda.",
     steps: [
       {
         label: "Diagnosticar",
@@ -117,7 +117,7 @@ export const serviceWorkflows: Record<ServiceWorkflowSlug, ServiceWorkflow> = {
     ],
   },
   "sistemas-a-medida": {
-    introduction: "Partimos de un proceso real y lo convertimos en una herramienta útil. Trabajamos por etapas para contrastar las decisiones con las personas que van a usar el sistema.",
+    introduction: "De los datos dispersos a un flujo compartido. Revisamos cada avance con quienes usarán el sistema.",
     steps: [
       {
         label: "Entender",
@@ -167,7 +167,7 @@ export const serviceWorkflows: Record<ServiceWorkflowSlug, ServiceWorkflow> = {
     ],
   },
   "identidad-digital": {
-    introduction: "Construimos un lenguaje visual que se pueda reconocer, utilizar y mantener. Cada etapa conecta la idea de marca con decisiones concretas de diseño e interacción.",
+    introduction: "Del estilo de tu marca a sus aplicaciones. Mira cómo construimos una identidad que tu equipo pueda usar.",
     steps: [
       {
         label: "Explorar",

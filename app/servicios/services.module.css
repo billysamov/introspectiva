@@ -10,3 +10,5 @@
 
 /* Las referencias conservan la captura completa, incluidas las vistas móviles. */
 .referenceVisual:not(.brandReference) .referenceImage{inset:60px 24px 58px;width:auto;height:auto;border:0;border-radius:0;transform:none;box-shadow:none;overflow:visible}.referenceVisual:not(.brandReference) .referenceImage img{object-fit:contain;object-position:center}
+
+.serviceActions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.serviceActions :global(.text-link){font-size:12px;gap:16px}

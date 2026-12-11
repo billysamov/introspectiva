@@ -1,11 +1,12 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, Check, ArrowUpRight, ArrowDown } from "lucide-react";
+import { ArrowLeft, Check, ArrowUpRight, ArrowDown, ArrowRight } from "lucide-react";
 import { services, projects } from "@/lib/content";
 import { ProjectPreview } from "@/components/project-media";
 import { servicePresentation } from "@/lib/service-presentation";
-import { Button, Eyebrow, Faq, ContactCta, TextLink } from "@/components/ui";
+import { Eyebrow, Faq, ContactCta, TextLink } from "@/components/ui";
+import { getServiceWhatsAppUrl } from "@/lib/contact-channels";
 import { ServiceDemo } from "@/components/service-demo";
 import { ServiceProcess } from "@/components/service-process";
 import { pageMetadata } from "@/lib/metadata";
@@ -34,10 +35,10 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
       <div className={styles.heroGrid}>
         <div className="page-enter">
           <Eyebrow number={service.number}>{service.name}</Eyebrow>
-          <h1>{presentation.headline}</h1>
+          <h1>{service.headline}</h1>
           <p className={styles.heroDescription}>{service.detail}</p>
           <div className={styles.heroActions}>
-            <Button href={`/contacto?servicio=${service.formValue}`}>Hablemos de tu proyecto</Button>
+            <a className="button" href={getServiceWhatsAppUrl(service.name)} target="_blank" rel="noopener noreferrer" aria-label={`Consultar ${service.name} por WhatsApp (se abre en otra pestaña)`}>Hablemos por WhatsApp <ArrowUpRight size={18}/></a>
             <a href="#proceso" className={styles.processLink}>Así trabajamos <ArrowDown size={15}/></a>
           </div>
         </div>
@@ -62,11 +63,11 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
         <div className={styles.referenceImage}>{presentation.image && <Image src={presentation.image} fill unoptimized={slug !== "identidad-digital"} sizes="(max-width: 700px) 85vw, 45vw" alt={presentation.imageAlt}/>}</div>
         <small>{slug === "identidad-digital" ? "Introspectiva Studio" : slug === "ecommerce" ? "D Gali Home · eCommerce" : "SIIS Ingeniería · Catálogo B2B"}</small>
       </div>}
-      <div data-reveal><Eyebrow number="04">IDEAS QUE TOMAN FORMA</Eyebrow><h2>{presentation.referenceTitle}</h2><p>{presentation.referenceText}</p><TextLink href={presentation.referenceHref}>{presentation.referenceCta}</TextLink></div>
+      <div data-reveal><Eyebrow number="04">IDEAS QUE TOMAN FORMA</Eyebrow><h2>{presentation.referenceTitle}</h2><p>{presentation.referenceText}</p>{slug === "sistemas-a-medida" ? <a className="text-link" href={getServiceWhatsAppUrl(service.name)} target="_blank" rel="noopener noreferrer">Consultar mi proceso por WhatsApp <ArrowRight size={18}/></a> : <TextLink href={presentation.referenceHref}>{presentation.referenceCta}</TextLink>}</div>
     </section>
     <section className={`wrap ${styles.audience}`} data-reveal><Eyebrow>¿ES PARA TI?</Eyebrow><p>{service.audience}</p><span>Partimos de lo que necesitas. El alcance, la inversión y los tiempos se definen contigo antes de comenzar.</span></section>
     <section className="wrap section faq-section"><div><Eyebrow>HABLEMOS CON CLARIDAD</Eyebrow><h2>Quizá te estás<br/>preguntando…</h2></div><Faq items={service.faq}/></section>
     <div className="wrap other-services"><h3>También podemos ayudarte con</h3>{services.filter(v=>v.slug!==slug).map(v=><Link key={v.slug} href={`/servicios/${v.slug}`}>{v.name}<ArrowUpRight size={18}/></Link>)}</div>
-    <ContactCta/>
+    <ContactCta businessFocused whatsappService={service.name}/>
   </>;
 }

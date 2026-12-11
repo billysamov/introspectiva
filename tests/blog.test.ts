@@ -20,5 +20,5 @@ test("direct article lookup also hides drafts and unpublished content", () => {
   assert.equal(getPostBySlug("privado", posts, now), undefined);
   assert.equal(getPostBySlug("no-existe", posts, now), undefined);
   assert.equal(getPostBySlug(fixture.slug, posts, now), fixture);
-  assert.deepEqual(getPublishedPosts(), []);
+  assert.deepEqual(getPublishedPosts([], now), []);
 });

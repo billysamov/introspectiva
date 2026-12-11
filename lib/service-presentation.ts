@@ -1,11 +1,10 @@
 export const servicePresentation: Record<string, {
-  headline: string; focus: string;
+  focus: string;
   capabilities: { title: string; text: string }[];
   image?: string; imageAlt: string; referenceTitle: string; referenceText: string;
   referenceHref: string; referenceCta: string;
 }> = {
   "diseno-web": {
-    headline: "Tu mejor versión. En cada pantalla.",
     focus: "Diseñamos sitios completos: cada página tiene un propósito y cada interacción, una razón de ser.",
     capabilities: [
       { title: "Contenido que orienta", text: "Organizamos servicios, proyectos y mensajes para que las personas encuentren lo que buscan sin dar vueltas." },
@@ -18,7 +17,6 @@ export const servicePresentation: Record<string, {
     referenceHref: "/proyectos/siis-ingenieria", referenceCta: "Explorar SIIS Ingeniería",
   },
   ecommerce: {
-    headline: "Una tienda que invita a elegir.",
     focus: "Conectamos la experiencia de compra con tu catálogo, tus pagos y la forma en que gestionas cada pedido.",
     capabilities: [
       { title: "Productos que se entienden", text: "Categorías, imágenes y fichas que ayudan a comparar opciones y tomar una decisión." },
@@ -31,7 +29,6 @@ export const servicePresentation: Record<string, {
     referenceHref: "/proyectos/d-gali-home", referenceCta: "Explorar D Gali Home",
   },
   "sistemas-a-medida": {
-    headline: "Tu operación, un paso adelante.",
     focus: "De un proceso manual a una herramienta útil. Construimos por etapas y validamos con las personas que la van a usar.",
     capabilities: [
       { title: "Procesos sin duplicación", text: "Identificamos tareas repetitivas y definimos un flujo con responsables, estados y reglas claras." },
@@ -44,7 +41,6 @@ export const servicePresentation: Record<string, {
     referenceHref: "/contacto?servicio=sistema", referenceCta: "Hablemos de tu operación",
   },
   "identidad-digital": {
-    headline: "Una identidad que se mueve contigo.",
     focus: "Símbolo, tipografía, color e interacción: un lenguaje coherente para todos los puntos de contacto digitales.",
     capabilities: [
       { title: "Una dirección reconocible", text: "Traducimos la personalidad de tu marca a criterios visuales que guían las decisiones de diseño." },

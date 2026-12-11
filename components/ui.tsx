@@ -4,6 +4,7 @@ import { projects } from "@/lib/content";
 import { HeroSection } from "./hero-section";
 import type { HeroVariant } from "./hero-backdrop";
 import { ProjectPreview } from "./project-media";
+import { getServiceWhatsAppUrl } from "@/lib/contact-channels";
 
 export function Button({ href, children, light = false, secondary = false }: { href: string; children: React.ReactNode; light?: boolean; secondary?: boolean }) {
   return <Link className={`button ${light ? "button-light" : ""} ${secondary ? "button-secondary" : ""}`} href={href}>{children}<ArrowUpRight size={20}/></Link>;
@@ -16,7 +17,7 @@ export function ProjectCard({ project }: { project: typeof projects[number]; ind
   return <Link href={`/proyectos/${project.slug}`} className={`project-card project-${project.color}`} data-reveal><ProjectPreview project={project}/><div className="project-caption"><div><h3>{project.name}</h3><p>{project.sector}</p></div><span>{project.category}</span></div></Link>;
 }
 export function Faq({ items }: { items: string[][] }) { return <div className="faq-list">{items.map(([question, answer]) => <details key={question}><summary>{question}<Plus size={20}/></summary><p>{answer}</p></details>)}</div>; }
-export function ContactCta({ businessFocused = false }: { businessFocused?: boolean } = {}) {
-  return <section className="contact-cta wrap" data-reveal><Eyebrow>{businessFocused ? "EMPECEMOS POR LO QUE NECESITAS" : "EL SIGUIENTE PASO ES CONTIGO"}</Eyebrow><div><h2>{businessFocused ? <>Tu próximo paso:<br/><span>resolver lo que te frena.</span></> : <>Las buenas ideas<br/>merecen <span>una gran web.</span></>}</h2><Link className="round-cta" href="/contacto" aria-label={businessFocused ? "Cuéntanos qué necesitas resolver" : "Cuéntanos tu proyecto"}><ArrowUpRight/></Link></div><p>{businessFocused ? "Cuéntanos qué te cuesta gestionar o qué no entienden tus clientes. Definimos contigo por dónde empezar." : "Cuéntanos qué tienes en mente. Le damos forma juntos."}</p></section>;
+export function ContactCta({ businessFocused = false, whatsappService }: { businessFocused?: boolean; whatsappService?: string } = {}) {
+  return <section className="contact-cta wrap" data-reveal><Eyebrow>{businessFocused ? "EMPECEMOS POR LO QUE NECESITAS" : "EL SIGUIENTE PASO ES CONTIGO"}</Eyebrow><div><h2>{businessFocused ? <>Tu próximo paso:<br/><span>resolver lo que te frena.</span></> : <>Las buenas ideas<br/>merecen <span>una gran web.</span></>}</h2>{whatsappService ? <a className="round-cta" href={getServiceWhatsAppUrl(whatsappService)} target="_blank" rel="noopener noreferrer" aria-label={`Consultar ${whatsappService} por WhatsApp (se abre en otra pestaña)`}><ArrowUpRight/></a> : <Link className="round-cta" href="/contacto" aria-label={businessFocused ? "Cuéntanos qué necesitas resolver" : "Cuéntanos tu proyecto"}><ArrowUpRight/></Link>}</div><p>{businessFocused ? "Cuéntanos qué te cuesta gestionar o qué no entienden tus clientes. Definimos contigo por dónde empezar." : "Cuéntanos qué tienes en mente. Le damos forma juntos."}</p></section>;
 }
 export function TextLink({ href, children }: { href: string; children: React.ReactNode }) { return <Link className="text-link" href={href}>{children}<ArrowRight size={18}/></Link>; }
