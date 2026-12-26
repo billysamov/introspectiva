@@ -7,6 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { HeroSection } from "@/components/hero-section";
 import { ProjectIdentity } from "@/components/project-media";
 import { ProjectViews } from "@/components/project-views";
+import { getProjectDetailStructuredData, serializeJsonLd } from "@/lib/structured-data";
 import styles from "@/components/project-media.module.css";
 
 export function generateStaticParams() {
@@ -26,9 +27,11 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
   if (!p) notFound();
   const next = projects[(projects.indexOf(p) + 1) % projects.length];
   const externalUrl = "externalUrl" in p ? (p.externalUrl as string | undefined) : undefined;
+  const schema = serializeJsonLd(getProjectDetailStructuredData(p));
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schema }} />
       <HeroSection variant="case" tone={slug === "servitotales" ? "rose" : slug === "florentin" ? "teal" : slug === "d-gali-home" ? "amber" : "blue"}>
       <div className="wrap project-detail-intro page-enter">
         <Link className="back-link" href="/proyectos">

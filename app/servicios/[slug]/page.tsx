@@ -12,6 +12,7 @@ import { ServiceProcess } from "@/components/service-process";
 import { pageMetadata } from "@/lib/metadata";
 import { HeroSection } from "@/components/hero-section";
 import type { HeroVariant } from "@/components/hero-backdrop";
+import { getServiceDetailStructuredData, serializeJsonLd } from "@/lib/structured-data";
 import styles from "../services.module.css";
 
 export function generateStaticParams() {
@@ -29,7 +30,9 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
   if (!service) notFound();
   const presentation = servicePresentation[slug];
   const heroVariants: Record<string, HeroVariant> = { "diseno-web": "web", ecommerce: "shop", "sistemas-a-medida": "systems", "identidad-digital": "identity" };
+  const schema = serializeJsonLd(getServiceDetailStructuredData(service));
   return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schema }} />
     <HeroSection variant={heroVariants[slug]}><div className={`wrap ${styles.detailHero}`}>
       <Link className="back-link" href="/servicios"><ArrowLeft size={16}/> Todos los servicios</Link>
       <div className={styles.heroGrid}>

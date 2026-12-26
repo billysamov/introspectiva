@@ -8,10 +8,13 @@ import { servicePresentation } from "@/lib/service-presentation";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./services.module.css";
 import { getServiceWhatsAppUrl } from "@/lib/contact-channels";
+import { getServicesOverviewStructuredData, serializeJsonLd } from "@/lib/structured-data";
 
 export const metadata = pageMetadata("Servicios de diseño y desarrollo digital", "Diseño web, tiendas online, sistemas a medida e identidad digital. Explora demostraciones y conoce cómo trabajamos.", "/servicios");
 export default function Services() {
+  const schema = serializeJsonLd(getServicesOverviewStructuredData());
   return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schema }} />
     <PageIntro variant="services" eyebrow="PROBLEMAS REALES, SOLUCIONES CONCRETAS" title="¿Qué está frenando" accent="tu negocio?" description="Poca visibilidad, consultas repetidas, pedidos desordenados o una marca difícil de reconocer. Encuentra qué podemos resolver y cómo hacerlo."/>
     <div className={`wrap ${styles.serviceDirectory}`}><span>ENCUENTRA TU SIGUIENTE PASO</span><nav aria-label="Explorar servicios">{services.map(s=><a key={s.slug} href={`#${s.slug}`}><span>{s.number}</span>{s.name}<ArrowDown size={13}/></a>)}</nav></div>
     <section className={`wrap ${styles.serviceShowcases}`} aria-label="Nuestros servicios">
