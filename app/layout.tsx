@@ -8,6 +8,7 @@ import { Motion } from "@/components/motion";
 import { BrandExperience } from "@/components/brand-experience";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { InteractiveCursor } from "@/components/interactive-cursor";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { site } from "@/lib/content";
 import { getGlobalStructuredData, serializeJsonLd } from "@/lib/structured-data";
 
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <WhatsAppButton />
         </Motion>
         <Footer />
+        <GoogleAnalytics />
       </body>
     </html>
   );
